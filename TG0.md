@@ -1,4 +1,3 @@
-Welcome to the Projeto-de-Desenvolvimento-de-Sistemas- wiki
 1.Problema ou oportunidade percebida: 
 Falta de Ferramentas acessiveis para monitorar o custo de energia!
 2.Razão ou justificativa para esta demanda:
